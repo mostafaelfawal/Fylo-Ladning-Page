@@ -12,7 +12,7 @@ export default function Header() {
         <motion.img
           src="/images/logo.svg"
           alt="logo"
-          className="md:w-fit w-20"
+          className="md:w-fit w-25"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.8, delay: 0.5 }}

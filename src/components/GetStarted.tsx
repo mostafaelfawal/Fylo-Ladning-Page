@@ -38,7 +38,7 @@ export default function GetStarted() {
 
       <motion.h1
         variants={item}
-        className="sm:text-4xl text-3xl font-semibold max-w-187 text-center"
+        className="md:text-4xl text-3xl font-semibold max-w-187 text-center"
       >
         All your files in one secure location, accessible anywhere.
       </motion.h1>

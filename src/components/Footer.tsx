@@ -38,7 +38,7 @@ export default function Footer() {
 
         <motion.div
           variants={container}
-          className="flex sm:flex-row flex-col gap-12 justify-between text-gray-300"
+          className="flex md:flex-row flex-col gap-12 justify-between text-gray-300"
         >
           {/* العنوان */}
           <motion.div variants={item} className="flex gap-7">
@@ -98,7 +98,7 @@ export default function Footer() {
           </motion.div>
 
           {/* أيقونات السوشيال ميديا */}
-          <motion.div variants={item} className="flex sm:justify-start justify-center gap-4 text-white">
+          <motion.div variants={item} className="flex md:justify-start justify-center gap-4 text-white">
             {[FaFacebook, FaTwitter, FaInstagram].map((Icon, i) => (
               <motion.button
                 key={i}

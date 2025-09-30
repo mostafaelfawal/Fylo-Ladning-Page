@@ -20,7 +20,7 @@ export default function Comments() {
     >
       <div>
         <img src="/images/bg-quotes.png" alt="quotes" />
-        <div className="flex sm:flex-row flex-col gap-5 -mt-3 pl-3">
+        <div className="flex md:flex-row flex-col gap-5 -mt-3 pl-3">
           <Comment
             avatar="/images/profile-1.jpg"
             name="Satish Patel"

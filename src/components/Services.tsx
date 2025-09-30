@@ -31,7 +31,7 @@ export default function Services() {
       className="flex justify-center items-center"
     >
       <div className="flex flex-col gap-16">
-        <div className="flex sm:flex-row flex-col justify-between gap-10">
+        <div className="flex md:flex-row flex-col justify-between gap-10">
           <motion.div variants={item}>
             <ServiceCard
               img="/images/icon-access-anywhere.svg"
@@ -49,7 +49,7 @@ export default function Services() {
           </motion.div>
         </div>
 
-        <div className="flex sm:flex-row flex-col justify-between gap-10">
+        <div className="flex md:flex-row flex-col justify-between gap-10">
           <motion.div variants={item}>
             <ServiceCard
               img="/images/icon-collaboration.svg"

@@ -29,7 +29,7 @@ export default function FyloWorks() {
       viewport={{ once: true, amount: 0.3 }}
       className="flex justify-center items-center"
     >
-      <div className="flex sm:flex-row flex-col gap-5 h-fit">
+      <div className="flex md:flex-row flex-col gap-5 h-fit">
         {/* الصورة */}
         <motion.img
           variants={item}

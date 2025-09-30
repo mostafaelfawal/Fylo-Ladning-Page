@@ -53,7 +53,7 @@ export default function EnterFylo() {
         {/* العنوان */}
         <motion.h2
           variants={item}
-          className="sm:text-4xl text-3xl font-semibold"
+          className="md:text-4xl text-3xl font-semibold"
         >
           Get early access today
         </motion.h2>
@@ -68,12 +68,12 @@ export default function EnterFylo() {
         {/* الإيميل + الزرار */}
         <motion.div
           variants={container}
-          className="flex sm:flex-row flex-col items-center justify-between sm:gap-15 gap-10"
+          className="flex md:flex-row flex-col items-center justify-between md:gap-15 gap-10"
         >
           <motion.input
             variants={item}
             onKeyDown={(e) => e.key === "Enter" && getStarted()}
-            className={`rounded-full  font-semibold py-2 text-lg px-6 outline-none sm:w-full w-80 ${
+            className={`rounded-full  font-semibold py-2 text-lg px-6 outline-none md:w-full w-80 ${
               error && !correctEmail
                 ? "border-2 border-red-500"
                 : "bg-white text-black border-2 border-green-500"

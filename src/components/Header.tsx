@@ -12,7 +12,7 @@ export default function Header() {
         <motion.img
           src="/images/logo.svg"
           alt="logo"
-          className="sm:w-fit w-20"
+          className="md:w-fit w-20"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.8, delay: 0.5 }}
@@ -20,7 +20,7 @@ export default function Header() {
 
         <nav>
           <motion.ul
-            className="text-gray-400 text-lg flex sm:gap-8 gap-4"
+            className="text-gray-400 text-lg flex md:gap-8 gap-4"
             initial={{ opacity: 0, x: 50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, delay: 0.6 }}

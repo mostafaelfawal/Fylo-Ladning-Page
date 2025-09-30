@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --color-main-background: #181f2aff;
+  --color-footer-background: #0b1523ff;
+  --color-testimonials-background: #202a3cff;
+  --color-call-to-action: #65e2d9ff;
+  --color-call-for-action: #339eccff;
+  --color-error: #ff4242ff;
+}
+
+button {
+  cursor: pointer;
+}
+
+*::selection {
+  background: var(--color-call-to-action);
+  color: rgb(40, 40, 40);
+}
+
+/* Scrollbar مخصص */
+::-webkit-scrollbar {
+  width: 10px; /* عرض الـ scrollbar */
+  height: 10px; /* لو كان أفقي */
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-main-background); /* الخلفية */
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    to bottom,
+    var(--color-call-to-action),
+    var(--color-call-for-action)
+  );
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(
+    to bottom,
+    var(--color-call-for-action),
+    var(--color-call-to-action)
+  );
+}
+
+/* للفايرفوكس */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-call-to-action) var(--color-main-background);
+}
